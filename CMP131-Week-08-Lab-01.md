@@ -503,22 +503,17 @@ When `loop_patterns.py` runs, it must:
 
 # Required Organization
 
-Organize the assignment as follows:
+Keep the following files in the repository root:
 
-* `Week-08`
-
-  * `Lab-01`
-
-    * `CMP131-Week-08-Lab-01.md`
-    * `AI-Use-Report.md`
-    * `src`
-
-      * `sales_bar_chart.py`
-      * `loop_patterns.py`
+* `CMP131-Week-08-Lab-01.md`
+* `AI-Use-Policy.md`
+* `AI-Use-Report.md`
+* `sales_bar_chart.py`
+* `loop_patterns.py`
 
 # Submission Requirements
 
-Submit or push the complete `Lab-01` folder.
+Commit and push the files below to the repository you created in your own GitHub account. Submit your public repository link in Blackboard Ultra as directed.
 
 The submission must include:
 
